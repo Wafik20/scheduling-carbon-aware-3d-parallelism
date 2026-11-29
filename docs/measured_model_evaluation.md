@@ -1,5 +1,9 @@
 # All measured eight-GPU configurations
 
+See the [audited four-policy comparison](four_policy_comparison.md) for the
+Pythia-410M table matched to Experiment II (arrival 0, absolute deadline 37),
+and the separate arrival-12 example.
+
 See the [zero-savings investigation](measured_models_zero_savings_audit.md) for
 the corrected trace provenance, independent accounting and quantum sensitivity.
 

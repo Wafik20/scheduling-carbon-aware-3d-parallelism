@@ -48,6 +48,11 @@ plots go under `--out`. Compare deadline-feasible completed jobs against the
 same episode's best feasible static layout; incomplete jobs are not savings.
 Use `--help` for token budgets, deadlines, switching costs, and oracle resolution.
 
+For the audited Pythia-410M arrival/start comparison, see the
+[four-policy table](docs/four_policy_comparison.md). To prepare or resume all
+nine models across the three recovered cyclic May traces, see the
+[A/B/C/D sweep guide](docs/arrival_policy_sweep.md); execution is opt-in.
+
 For all nine measured eight-GPU model menus, see
 [the measured-model CPU runner](docs/measured_model_evaluation.md). It retains
 placement and microbatch variants and compares a fixed-start configuration
