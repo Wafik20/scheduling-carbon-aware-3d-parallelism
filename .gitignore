@@ -47,3 +47,5 @@ htmlcov/
 # External training dependencies
 /Megatron-LM/
 /apex/
+
+/conference_paper
