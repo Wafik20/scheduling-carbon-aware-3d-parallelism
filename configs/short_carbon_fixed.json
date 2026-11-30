@@ -1,0 +1,11 @@
+[
+  {
+    "start_s": 0,
+    "end_s": 10800,
+    "tp": 1,
+    "pp": 2,
+    "dp": 2,
+    "order": "tp-cp-ep-dp-pp",
+    "micro_batch_size": 2
+  }
+]

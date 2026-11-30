@@ -1,0 +1,20 @@
+[
+  {
+    "start_s": 0,
+    "end_s": 3600,
+    "tp": 4,
+    "pp": 1,
+    "dp": 1,
+    "order": "tp-cp-ep-dp-pp",
+    "micro_batch_size": 2
+  },
+  {
+    "start_s": 3600,
+    "end_s": 10800,
+    "tp": 1,
+    "pp": 4,
+    "dp": 1,
+    "order": "tp-cp-ep-dp-pp",
+    "micro_batch_size": 2
+  }
+]

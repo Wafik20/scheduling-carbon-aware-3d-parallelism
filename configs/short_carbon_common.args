@@ -1,0 +1,49 @@
+--num-layers 24
+--hidden-size 2048
+--ffn-hidden-size 8192
+--num-attention-heads 16
+--seq-length 1024
+--max-position-embeddings 1024
+--global-batch-size 16
+--padded-vocab-size 50304
+--make-vocab-size-divisible-by 128
+--position-embedding-type rope
+--rotary-base 10000
+--rotary-percent 0.25
+--untie-embeddings-and-output-weights
+--no-persist-layer-norm
+--attention-softmax-in-fp32
+--normalization LayerNorm
+--norm-epsilon 0.00001
+--init-method-std 0.02
+--optimizer adam
+--adam-beta1 0.9
+--adam-beta2 0.999
+--adam-eps 0.00000001
+--weight-decay 0.1
+--clip-grad 1.0
+--lr 0.00015
+--min-lr 0.00001
+--lr-decay-style cosine
+--lr-decay-iters 13593
+--lr-warmup-iters 136
+--tokenizer-type GPT2BPETokenizer
+--vocab-file /opt/data/tokenizers/megatron/gpt2-vocab.json
+--merge-file /opt/data/tokenizers/megatron/gpt2-merges.txt
+--data-path /workspace/project/data/native_indexed/dclm_text_document
+--split 100,0,0
+--dataloader-type single
+--num-workers 0
+--eval-iters 0
+--eval-interval 1000
+--log-interval 1
+--bf16
+--use-distributed-optimizer
+--transformer-impl local
+--rerun-mode disabled
+--hidden-dropout 0.1
+--attention-dropout 0.1
+--no-gradient-accumulation-fusion
+--ckpt-format torch_dist
+--dist-ckpt-optim-fully-reshardable
+--seed 1234

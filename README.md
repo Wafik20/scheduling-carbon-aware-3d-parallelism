@@ -4,10 +4,23 @@ Research code for profiling DP/TP/PP configurations, scheduling training against
 carbon-intensity traces, and comparing carbon emissions under a token budget
 and deadline. A valid layout satisfies `TP * PP * DP = world size`.
 
-This is a fresh-start codebase. Historical measurements, experiment outputs,
-notebooks, datasets, and cluster-specific submissions are not included. Generate
-new traces and profiles for each study; do not interpret synthetic demo results
-as hardware measurements.
+Historical measurements, experiment outputs, notebooks, and datasets are local
+artifacts, not versioned source. Cluster-specific launchers document the current
+experiment. Generate new traces and profiles for each study; do not interpret
+synthetic demo results as hardware measurements.
+
+## Current dynamic-parallelism experiment
+
+- [Experiment guide](docs/short_carbon_launch.md): Pythia-1.4B launch commands,
+  input preparation, profiling assumptions, IB requirements, and acceptance checks.
+- [Architecture](docs/dynamic_parallelism.md): scheduler/Megatron responsibilities,
+  time-driven switching, and current limitations.
+
+The supported native launcher is `scripts/short_carbon_experiment.sbatch`, with
+`configs/short_carbon_*`. Its indexed dataset lives in `data/native_indexed/`;
+previous native validation artifacts live in `runs/native_validation_history/`.
+Both directories are ignored. The modified Megatron implementation remains in the
+external fork, not duplicated in this repository.
 
 ## Install
 
